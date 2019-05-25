@@ -19,5 +19,6 @@ Example: `{
 	"code":"4000521012847",
 	"origin":"de"
 }`
+Make a PUT request on _your.api.domain_/getProduct.
 
 As a response you get a giant JSON Object with all information.
